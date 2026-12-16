@@ -1,12 +1,20 @@
 # 🗺️ ContribMap — Find Your First Open Source Contribution
 
-\<p align="center">
-&#x20; \<strong>Discover. Match. Contribute. Grow.\</strong>
-\</p>
+<p align="center">
+  <strong>Discover. Match. Contribute. Grow.</strong>
+</p>
 
-\<p align="center">   A personalized platform that helps beginner developers discover meaningful open-source opportunities based on their skills and experience. \</p>
+<p align="center">
+  A personalized platform that helps beginner developers discover meaningful open-source opportunities based on their skills and experience.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub_API-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub_API-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/GitHub_API-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub API" />
+</p>
 
 ---
 
@@ -51,16 +59,16 @@ The actual contribution takes place on GitHub through the original issue link.
 
 ## ✨ Key Features
 
-| Feature               | Description                                                            |
-| --------------------- | ---------------------------------------------------------------------- |
-| 🔐 Authentication     | Register and securely log in to your account.                          |
-| 👤 Developer Profile  | Manage your technical skills and experience level.                     |
-| 🔎 Issue Discovery    | Discover real open-source issues using the GitHub REST API.            |
-| 🎯 Smart Matching     | Rank issues using a transparent 0–100 matching algorithm.              |
-| 📊 Match Explanation  | Understand why an issue matches your skills.                           |
-| 🏷️ Search & Filters  | Filter issues by skills, beginner-friendly labels, and freshness.      |
-| 🔖 Bookmarks          | Save interesting issues for later.                                     |
-| 📌 Progress Tracking  | Track issues as Interested, In Progress, or Completed.                 |
+| Feature | Description |
+|---|---|
+| 🔐 Authentication | Register and securely log in to your account. |
+| 👤 Developer Profile | Manage your technical skills and experience level. |
+| 🔎 Issue Discovery | Discover real open-source issues using the GitHub REST API. |
+| 🎯 Smart Matching | Rank issues using a transparent 0–100 matching algorithm. |
+| 📊 Match Explanation | Understand why an issue matches your skills. |
+| 🏷️ Search & Filters | Filter issues by skills, beginner-friendly labels, and freshness. |
+| 🔖 Bookmarks | Save interesting issues for later. |
+| 📌 Progress Tracking | Track issues as Interested, In Progress, or Completed. |
 | 💾 Persistent Storage | Store user information, skills, cached issues, and bookmarks in MySQL. |
 
 ---
@@ -71,13 +79,13 @@ ContribMap uses a deterministic, rule-based matching algorithm to calculate how 
 
 Each issue receives a score between **0 and 100**.
 
-| Matching Factor             |         Weight |
-| --------------------------- | -------------: |
-| Skill Overlap               |      50 Points |
-| Difficulty Fit              |      20 Points |
-| Beginner-Friendly Labels    |      20 Points |
-| Freshness / Recent Activity |      10 Points |
-| **Total**                   | **100 Points** |
+| Matching Factor | Weight |
+|---|---:|
+| Skill Overlap | 50 Points |
+| Difficulty Fit | 20 Points |
+| Beginner-Friendly Labels | 20 Points |
+| Freshness / Recent Activity | 10 Points |
+| **Total** | **100 Points** |
 
 ### Example
 
@@ -91,7 +99,7 @@ ContribMap evaluates the available matching signals and generates a score along 
 
 - Matches 3 of your 4 selected skills.
 - Contains a beginner-friendly label.
-- Recently updated repository issue.
+- Recently updated issue.
 
 **Note:** This score is a ContribMap heuristic, not an official GitHub rating. GitHub does not provide a reliable difficulty rating for every issue, so difficulty and skill relevance are estimated using available metadata.
 
@@ -192,15 +200,15 @@ flowchart TD
 
 ## 🛠️ Technology Stack
 
-| Technology      | Purpose                                      |
-| --------------- | -------------------------------------------- |
-| React.js        | Frontend development                         |
-| CSS             | Responsive user interface and styling        |
-| Node.js         | Backend runtime                              |
-| Express.js      | REST API development                         |
-| MySQL           | Relational database                          |
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| CSS | Responsive user interface and styling |
+| Node.js | Backend runtime |
+| Express.js | REST API development |
+| MySQL | Relational database |
 | GitHub REST API | Discover public repositories and open issues |
-| Git & GitHub    | Version control and collaboration            |
+| Git & GitHub | Version control and collaboration |
 
 ---
 
@@ -240,7 +248,7 @@ ContribMap/
 └── README.md
 ```
 
-*The database directory represents the intended database setup structure; adjust this section if the SQL scripts have not yet been added to the repository.*
+*Adjust the database directory listing if the SQL scripts have not yet been added to the repository.*
 
 ---
 
@@ -261,7 +269,7 @@ Make sure you have installed:
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ContribMap.git
+git clone https://github.com/Bhavesh-Malpure/ContribMap.git
 
 cd ContribMap
 ```
@@ -374,7 +382,7 @@ Click the Fork button at the top-right corner of this repository.
 **Step 2: Clone Your Fork**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ContribMap.git
+git clone https://github.com/YOUR_GITHUB_USERNAME/ContribMap.git
 
 cd ContribMap
 ```
@@ -413,13 +421,13 @@ git commit -m "feat: describe your contribution"
 
 Some suggested commit prefixes:
 
-| Prefix      | Purpose                         |
-| ----------- | ------------------------------- |
-| `feat:`     | New functionality               |
-| `fix:`      | Bug fixes                       |
-| `docs:`     | Documentation changes           |
-| `refactor:` | Code improvements               |
-| `test:`     | Test additions or modifications |
+| Prefix | Purpose |
+|---|---|
+| `feat:` | New functionality |
+| `fix:` | Bug fixes |
+| `docs:` | Documentation changes |
+| `refactor:` | Code improvements |
+| `test:` | Test additions or modifications |
 
 **Step 6: Push Your Branch**
 
@@ -531,11 +539,11 @@ Every contribution, no matter how small, helps make open source more accessible.
 
 ---
 
-\<p align="center">
-&#x20; \<h3>Built By Bhavesh Malpure\</h3>
-&#x20; \<strong>For Open Source Community ❤️\</strong>
-\</p>
+<p align="center">
+  <h3>Built By Bhavesh Malpure</h3>
+  <strong>For Open Source Community ❤️</strong>
+</p>
 
-\<p align="center">
-&#x20; \<em>Making the first open-source contribution easier, one issue at a time.\</em>
-\</p>
+<p align="center">
+  <em>Making the first open-source contribution easier, one issue at a time.</em>
+</p>
